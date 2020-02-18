@@ -14,3 +14,4 @@ Les fonctionnalités suivantes seront implémentées :
 
 * Authentification 2FA
 * Catégories de dépenses/recettes
+* Import/export en CSV
