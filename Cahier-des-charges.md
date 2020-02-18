@@ -13,3 +13,4 @@ Les fonctionnalités suivantes seront implémentées :
 ### Secondaires
 
 * Authentification 2FA
+* Catégories de dépenses/recettes
