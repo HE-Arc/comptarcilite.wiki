@@ -11,7 +11,6 @@ Les fonctionnalités suivantes seront implémentées :
   * Partage de compte avec d'autres users
   
 ### Secondaires
-
-* Authentification 2FA
 * Catégories de dépenses/recettes
 * Import/export en CSV
+* Authentification 2FA
